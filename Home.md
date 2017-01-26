@@ -14,21 +14,22 @@ Java(TM) SE Runtime Environment (build 1.8.0_102-b14)<BR>
 Java HotSpot(TM) 64-Bit Server VM (build 25.102-b14, mixed mode)<BR>
 ### First run
 I create 1 000 000 jobs which should timeout after 1 minute.<BR>
-The wheel timer ticks every 1 millisecond.
-Results:
-Time to add Jobs: 463 ms
-max: 60 095 ms
-min: 59 999 ms
+The wheel timer ticks every 1 millisecond.<BR>
+Results:<BR>
+Time to add Jobs: 463 ms<BR>
+max: 60 095 ms<BR>
+min: 59 999 ms<BR>
 ### Second run
 I create 1 000 000 jobs which should timeout after 1 minute.<BR>
-The wheel timer ticks every 5 millisecond.
-Results:
-Time to add Jobs: 405 ms
-max: 60 000 ms
-min: 59 995 ms
+The wheel timer ticks every 5 millisecond.<BR>
+Results:<BR>
+Time to add Jobs: 405 ms<BR>
+max: 60 000 ms<BR>
+min: 59 995 ms<BR>
 ### Third run
 I create 100 000 jobs which should timeout after 1 minute.<BR>
-The wheel timer ticks every 1 millisecond.
-Time to add Jobs: 50 ms
-max: 60 000 ms
-min: 59 999 ms
+The wheel timer ticks every 1 millisecond.<BR>
+Results:<BR>
+Time to add Jobs: 50 ms<BR>
+max: 60 000 ms<BR>
+min: 59 999 ms<BR>
