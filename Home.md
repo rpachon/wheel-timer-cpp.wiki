@@ -21,7 +21,7 @@ max: 60 095 ms<BR>
 min: 59 999 ms<BR>
 ### Second run
 I create 1 000 000 jobs which should timeout after 1 minute.<BR>
-The wheel timer ticks every 5 millisecond.<BR>
+The wheel timer ticks every 5 milliseconds.<BR>
 Results:<BR>
 Time to add Jobs: 405 ms<BR>
 max: 60 000 ms<BR>
