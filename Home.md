@@ -18,6 +18,7 @@ Time to add Jobs: 463 ms
 max: 60 095 ms
 min: 59 999 ms
 ```
+As I would like to tick every 1 ms, I can say that for 1 000 000 jobs timeout with an error of 0.15% (59 999 and 60 001 are acceptable). This is due to the tick duration of 1 ms which consume a lot of CPU.
 ### Second run
 I create 1 000 000 jobs which should timeout after 1 minute.<BR>
 The wheel timer ticks every 5 milliseconds.<BR>
@@ -27,6 +28,7 @@ Time to add Jobs: 405 ms
 max: 60 000 ms
 min: 59 995 ms
 ```
+As I would like to tick every 5 ms, I can say that for 1 000 000 jobs timeout with an error of 0% (59 995 and 60 005 are acceptable). 
 ### Third run
 I create 100 000 jobs which should timeout after 1 minute.<BR>
 The wheel timer ticks every 1 millisecond.<BR>
@@ -36,3 +38,6 @@ Time to add Jobs: 50 ms
 max: 60 000 ms
 min: 59 999 ms
 ```
+As I would like to tick every 1 ms, I can say that for 100 000 jobs timeout with an error of 0% (59 999 and 60 001 are acceptable).<BR>
+
+So we can conclude that there is a factor between the number of jobs and the tick duration of the wheel.
