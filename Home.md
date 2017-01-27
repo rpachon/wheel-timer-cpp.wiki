@@ -13,22 +13,26 @@ core I7 920 24GB RAM (tribands), linux mint 18 4.4.0-38-generic x86_64 x86_64 x8
 I create 1 000 000 jobs which should timeout after 1 minute.<BR>
 The wheel timer ticks every 1 millisecond.<BR>
 ```
-Results
-Time to add Jobs: 463 ms<BR>
-max: 60 095 ms<BR>
-min: 59 999 ms<BR>
+Results:
+Time to add Jobs: 463 ms
+max: 60 095 ms
+min: 59 999 ms
 ```
 ### Second run
 I create 1 000 000 jobs which should timeout after 1 minute.<BR>
 The wheel timer ticks every 5 milliseconds.<BR>
-Results:<BR>
-Time to add Jobs: 405 ms<BR>
-max: 60 000 ms<BR>
-min: 59 995 ms<BR>
+```
+Results:
+Time to add Jobs: 405 ms
+max: 60 000 ms
+min: 59 995 ms
+```
 ### Third run
 I create 100 000 jobs which should timeout after 1 minute.<BR>
 The wheel timer ticks every 1 millisecond.<BR>
-Results:<BR>
-Time to add Jobs: 50 ms<BR>
-max: 60 000 ms<BR>
-min: 59 999 ms<BR>
+```
+Results:
+Time to add Jobs: 50 ms
+max: 60 000 ms
+min: 59 999 ms
+```
