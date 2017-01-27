@@ -40,4 +40,5 @@ min: 59 999 ms
 ```
 As I would like to tick every 1 ms, I can say that for 100 000 jobs timeout with an error of 0% (59 999 and 60 001 are acceptable).<BR>
 
-So we can conclude that there is a factor between the number of jobs and the tick duration of the wheel.
+So we can conclude that there is a factor between the number of jobs and the tick duration of the wheel.<BR>
+But in a real world the number of job which timeout is probably less than 10% and in an ideal world it should be 0%. So it could probably have a greater number of jobs without losing accuracy.
